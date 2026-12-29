@@ -8,6 +8,8 @@ This adds a line-in to Sonos speakers that don't have one, like the Sonos Arc. A
 
 **Full guide with pictures:** [English (PDF)](Guide-EN.pdf) | [Deutsch (PDF)](Anleitung-DE.pdf)
 
+**3D-printed case:** [Download on MakerWorld](https://makerworld.com/en/models/3964200-vinyl-line-in-to-sonos-streamer-case)
+
 Based on ["Vinyl on Sonos" by Will Kapcio](https://whiskeykilo.pages.dev/posts/vinyl_on_sonos/).
 
 ## What you need
@@ -25,7 +27,7 @@ Based on ["Vinyl on Sonos" by Will Kapcio](https://whiskeykilo.pages.dev/posts/v
 
 The case in the picture fits the Raspberry Pi Zero 2 W with the Raspiaudio Ultra++ on top. It prints in two parts and needs no screws.
 
-**Download on MakerWorld:** link coming soon
+**Download on MakerWorld:** [Vinyl & Line-In to Sonos Streamer Case](https://makerworld.com/en/models/3964200-vinyl-line-in-to-sonos-streamer-case)
 
 ## Setup
 
