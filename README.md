@@ -1,8 +1,10 @@
-# Vinyl to Sonos
+# Vinyl to Sonos: stream your turntable with a Raspberry Pi
 
 ![Blue 3D-printed case for the Raspberry Pi on a wooden table next to a turntable (rendered image)](images/vinyl-to-sonos.jpg)
 
 Put on a record and Sonos starts playing by itself. Lift the needle and it stops again.
+
+This adds a line-in to Sonos speakers that don't have one, like the Sonos Arc. A Raspberry Pi Zero 2 W picks up the sound of your record player and streams it over Wi-Fi. It should also work with a CD player, cassette deck or anything else with a line or headphone output.
 
 **Full guide with pictures:** [English (PDF)](Guide-EN.pdf) | [Deutsch (PDF)](Anleitung-DE.pdf)
 
@@ -18,6 +20,12 @@ Based on ["Vinyl on Sonos" by Will Kapcio](https://whiskeykilo.pages.dev/posts/v
 - Sonos speaker
 
 **The Pi and the Sonos speaker have to be in the same home network.** The guest Wi-Fi usually won't work, and the Pi only does 2.4 GHz.
+
+## 3D-printed case
+
+The case in the picture fits the Raspberry Pi Zero 2 W with the Raspiaudio Ultra++ on top. It prints in two parts and needs no screws.
+
+**Download on MakerWorld:** link coming soon
 
 ## Setup
 
@@ -106,6 +114,6 @@ Sonos buffers a few seconds. That's fine for music, but not for TV or games.
 ## Good to know
 
 - Anyone in your home network can open the stream.
-- Tested with a turntable and a Sonos Arc. Other players with a line or headphone output should work too.
-- The script was generated with AI (Claude) and comes without warranty.
+- So far tested with a turntable and a Sonos Arc only.
+- The script and the 3D model were generated with AI (Claude) and come without warranty.
 - Not affiliated with Sonos, Raspberry Pi or Raspiaudio.
